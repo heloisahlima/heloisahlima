@@ -33,7 +33,7 @@
   <img width="6" />
   <img src="https://asset.brandfetch.io/idAnDTFapY/idDdbxxs3M.png" height="36" alt="krita_icon"  />
   <img width="6" />
-  <img src="https://asset.brandfetch.io/idAnDTFapY/idDdbxxs3M.png" height="36" alt="krita_icon"  />
+  <img src="Python-logo-notext.svg.webp" height="40" alt="krita_icon"  />
   <img width="6" />
 
 ---
