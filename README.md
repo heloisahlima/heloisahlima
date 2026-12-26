@@ -52,6 +52,9 @@
   <a href = "https://gdi-games.itch.io/" target="_blank">
     <img src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"
   </a>
+  <a href = "https://sl1nk.com/portfolio-heloisah-lima" target="_blank">
+    <img src="https://img.shields.io/badge/portfolio-7866ad?style=for-the-badge"
+  </a>
 </div>
 
 ---
